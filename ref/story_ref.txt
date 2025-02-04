@@ -1,0 +1,78 @@
+Table of Content:
+    WORLD_BUILDING
+    FLOW
+
+
+
+
+
+
+
+WORLD_BUILDING:
+    Fantasy
+        Western style
+        Middle aged
+        Industrial aged
+    Magic
+        Elemental base
+        Physical base
+        Sprit base
+    Sci-fi
+        Advanced technology
+        Space age tech
+
+
+FLOW:
+    Where the frick am I
+    Communicate
+    World basic
+    Imperial family
+    Imperial library
+    Sword master
+        Sword is cool, but ...
+        I prefer projectile weapon(spear).
+    I'm free for now
+        Adventure guild
+    Planing for the future
+    Gathering in forest
+    Back to imperial castle
+    Black smith
+        Sword
+        Bow
+    Alchemy
+        Potions making
+        Magic infuse material
+    Magic tools
+        Magic crystal
+        Magic space storage
+    Gear up
+        Utility
+    Search for perfect place
+    Base building 1
+    Researching magic
+        Magical biology
+        Testing
+    Order from Imperial castle
+        Planing for defense
+        Giant monster horde
+    Attract attention
+        Operation security 
+        Spy and honey pot
+        Let them slide
+    Base building
+    High-tech Infrastructure
+    Call form imperial castle
+        Explain and declare
+        Showing off
+        Demonstrate the Ability and Potential
+    Attention
+    Demons
+        They are Human too.
+
+
+
+
+
+
+
+
