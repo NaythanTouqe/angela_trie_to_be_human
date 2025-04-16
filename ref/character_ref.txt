@@ -1,236 +1,262 @@
 Table of Content:
-    MAIN_CHARACTER
-    SUPPORT_CHARACTER_0
+	MAIN_CHARACTER (Angela Glace)
+	SUPPORT_CHARACTER_1 (Alex Zenta)
+	SUPPORT_CHARACTER_2 (Emily Sucrose)
+	SUPPORT_CHARACTER_3 (Oliver Antara)
+	SUPPORT_CHARACTER_4 (Olivia Halana)
+
+	SIDE_CHARACTER_1 (Aqua Forterra)
+
 
 
 
 MAIN_CHARACTER:
-    Name:   Angela Glace
-    Alias:  Angela
-            Angie
-            Layla
-    Gender: Female
-    Age:    22 y (physical world time only)
-    Height: 166cm (no shoe, no boot, no )
-    Race:   Andriod (human with fully augmented bionic intelligence)
+	Name:	Angela Glace
+	Alias:	Angela
+			Angie
+			Layla
+	Gender: Female
+	Age:	22 y (physical world time only)
+	Height:	176cm (no shoe, no boot)
+	Race:	Andriod (augmented bionic intelligence)
 
-    Features:
-        Bust:   88cm
-        Band:   64cm
-        Waist:  56cm
-        Hip:    84cm
+	Features:
+		Bust:	88cm
+		Band:	64cm
+		Waist:	56cm
+		Hip:	84cm
 
-        vary BIG breast
-            Bust - Band = 24
-            base on "Continental Europe cup size"
-            size = G cup
-            //Prety Big :]
-        hipnoticing hips
-        Beautiful (SURE DUDE)
-        Mature
-        Light-blue eyes
-        Black hair
-        Black stripe around her neck
+		vary BIG breast
+			Bust - Band = 24
+			//base on "Continental Europe cup size"
+			size = G cup
+			//THAT'S PRETY BIG :]
+		hipnoticing hips
+		Beautiful (SURE DUDE)
+		Mature
+		Light-blue eyes
+		Black hair
+		Black stripe around her neck
 
-    Personality:
-        Elegant
-        Well etiquette
-        Nerd + Geek
-        Super Intelligent
-        Safety first
+	Personality:
+		Elegant
+		Well etiquette
+		Nerd + Geek
+		Super Intelligent
 
-    Trait:
-        Quick learning      (Passive) [AlwaysActive]
-        Quick thinking      (Passive) [AlwaysActive]
-        Multi-processing    (Passive) [AlwaysActive]
-        Multi-tasking       (Passive) [AlwaysActive]
-            Because her brain have been replaced with tiny super computer.
-            Making her brain process can 1,600,000 thing simotesniuse and ~8,000,000 time faster than,
-            average biological human.
+	Trait:
+		Quick learning	  (Passive) [AlwaysActive]
+		Quick thinking	  (Passive) [AlwaysActive]
+		Multi-processing	(Passive) [AlwaysActive]
+		Multi-tasking	   (Passive) [AlwaysActive]
+			Because her brain have been replaced with tiny super computer.
+			Making her brain process can 1,600,000 thing simotesniuse and ~8,000,000 time faster than,
+			average biological human.
 
-        Eidetic memory
-        Photographic memory
-        Perfect memory
-            Because of her super computer brain.
-            It make her memorizing everything she can observe and perceive in perfect accuracy and integrity,
-            and it can be recall at any time as her wish.
+		Eidetic memory
+		Photographic memory
+		Perfect memory
+			Because of her super computer brain.
+			It make her memorizing everything she can observe and perceive in perfect accuracy and integrity,
+			and it can be recall at any time as her wish.
 
-        Totel complete body control:
-            Because of her synthetic biotechnology and cybernetic body and pair with her augmented brain.
-            It give her an absolute control of her body with sub millimeter accuracy and without any reflex reaction.
+		Totel complete body control:
+			Because of her synthetic biotechnology and cybernetic body and pair with her augmented brain.
+			It give her an absolute control of her body with sub millimeter accuracy and without any reflex reaction.
 
-        Super human strength:
-            Also because of her SUPER HIGH-QUALITY synthetic biotechnology and fully cybernetic body.
-            It giving her 4 time more strength than average biological human.
+		Super human strength:
+			Also because of her SUPER HIGH-QUALITY synthetic biotechnology and fully cybernetic body.
+			It giving her 4 time more strength than average biological human.
 
-        Super perception:
-            Her eyes can see 'infrared light' and 'ultra-violet light' crisp and detail as it is a normal color light,
-            that also implied she have night vision and thermal vision as well.
-            Her ears can pick up any extremely quiet noise around her in 10 meter radius,
-            and also can hear ultrasonic sound in any frequency up to 260 kHz.
-            Her skin is very sensitive to temperature and touch.
-            Her nose can measure humidity and particles in the air as well.
+		Super perception:
+			Her eyes can see 'infrared light' and 'ultra-violet light' crisp and detail as it is a normal color light,
+			that also implied she have night vision and thermal vision as well.
+			Her ears can pick up any extremely quiet noise around her in 10 meter radius,
+			and also can hear ultrasonic sound in any frequency up to 260 kHz.
+			Her skin is very sensitive to temperature and touch.
+			Her nose can measure humidity and particles in the air as well.
 
-        Perfect immune system:
-             She is pretty much immune to any bacteria, virus and fungus.
-             And it also make her immune to almost all poisonous substances as well.
+		Perfect immune system:
+			 She is pretty much immune to any bacteria, virus and fungus.
+			 And it also make her immune to almost all poisonous substances as well.
 
-        Fast self healing organs:
-            Her body can heal them self when damage REALLY fast, but it will consume her a lot of her energy as well.
+		Fast self healing organs:
+			Her body can heal them self when damage REALLY fast, but it will consume her a lot of her energy as well.
 
-        Always in perfect shape:
-            Her digestive system is as good as her immune system and she don't store energy as fat.
+		Always in perfect shape:
+			Her digestive system is as good as her immune system and she don't store energy as fat.
 
-        Metaturnal / Cathemeral:
-            No need for sleep. Always awake
+		Metaturnal / Cathemeral:
+			No need for sleep. Always awake
 
-    Note:
+	Note:
+		curently sided with "Forterra empire" (see ./ref/details_thing.txt)
 
 
 
 
 SUPPORT_CHARACTER_1:
-    Name:   Alex Zenta
-    Alias:
-            Alex
-            Lex
-    Gender: Male
-    Age:    19
-    Height: 183cm
-    Race:   Human
-    Features:
-            Handsome
-            Blonde hair
+	Name:   Alex Zenta
+	Alias:	Alex
+			Lex
+	Gender: Male
+	Age:	20
+	Height: 183cm
+	Race:   High Human (Artificial Human)
 
-    Personality:
-        Nerd + Geek
-        Knowledgeable
-        Confident
-        Leadership
+	Features:
+		Handsome
+		Blonde hair
+		hiden muscular (strong but doesn't show much)
 
-    Trait:
-        Quick learning
-        Fire Magic proficiency
-        Wind Magic proficiency
-        Water Magic proficiency
-        Dirt Magic proficiency
+	Personality:
+		Nerd + Geek
+		Knowledgeable
+		Confident
 
-    Note:
-        Dropout from school for 2 years because of some accident.
-        Intern Engineer (technical assistant).
-        Really close friend with Angela.
-        Know a lot of Angela's personal live.
+	Trait:
+		Quick learning
+		Fire Magic proficiency
+		Wind Magic proficiency
+		Water Magic proficiency
+		Dirt Magic proficiency
+		Perfect genetic
+
+	Note:
+		Dropout from school for 3 years because of some incident.
+		Intern Engineer (technical assistant).
+		Really close friend with Angela.
+		Know a lot of Angela's personal live.
+		from 200 years before Angela (Earth time UTC)
 
 
 
  
 SUPPORT_CHARACTER_2:
-    Name:   Emily Sucrose
-    Alias:
-            Emily
-            Ellie
-            Amy
-    Gender: Female
-    Age:    16
-    Height: 152cm
-    Race:   Human
+	Name:   Emily Sucrose
+	Alias:	Emily
+			Ellie
+			Amy
+	Gender: Female
+	Age:	16
+	Height: 152cm
+	Race:   Human
 
-    Features:
-        Bust:   82cm
-        Band:   62cm
-        Waist:  57cm
-        Hip:    78cm
+	Features:
+		Bust:	81cm
+		Band:	62cm
+		Waist:	57cm
+		Hip:	78cm
 
-        BIG breast
-            Bust - Band = 20
-            base on "Continental Europe cup size"
-            size = E cup
-            //Prety Big :]
-        Beautiful
-        Wifey
+		BIG breast
+			Bust - Band = 19
+			//base on "Continental Europe cup size"
+			size = D cup
+			//Prety Big :]
+		Beautiful
+		Wife-fy
 
-    Personality:
-        Shy
-        Lonely
-        Gloomy
-        Timmid
-        Understanding
+	Personality:
+		Shy
+		Lonely
+		Gloomy
+		Timmid
+		Understanding
 
-    Trait:
-        Quick learning
-        Holy Magic proficiency
-        Water Magic proficiency
-        Wind Magic proficiency
+	Trait:
+		Quick learning
+		Holy Magic proficiency
+		Water Magic proficiency
+		Wind Magic proficiency
 
-    Note:
+	Note:
 
 
 
 
 
 SUPPORT_CHARACTER_3:
-    Name:   Oliver Antara
-    Alias:
-            Oliver
-    Gender: Male
-    Age:    16
-    Height: 185cm
-    Race:   Human
+	Name:   Oliver Antara
+	Alias:	Oliver
+	Gender: Male
+	Age:	16
+	Height: 185cm
+	Race:   Human
 
-    Features:
-        Handsome
-        Muscular
+	Features:
+		Handsome
+		Muscular
 
-    Personality:
-        Dick Head
-        Musclebrain
-        Hot headed
+	Personality:
+		Dick Head
+		Musclebrain
+		Hot headed
 
-    Trait:
-        Body Strength Magic proficiency
-        Fire Magic proficiency
-        Dirt Magic proficiency
+	Trait:
+		Body Strength Magic proficiency
+		Fire Magic proficiency
+		Dirt Magic proficiency
 
-    Note:
+	Note:
 
 
 
 
 SUPPORT_CHARACTER_4:
-    Name:   Olivia Halana
-    Alias:
-            Olivia
-    Gender: Female
-    Age:    16
-    Height: 161cm
-    Race:   Human
+	Name:   Olivia Halana
+	Alias:	Olivia
+	Gender: Female
+	Age:	16
+	Height: 161cm
+	Race:   Human
 
-    Features:
-        Bust:   93cm
-        Band:   62cm
-        Waist:  55cm
-        Hip:    92cm
+	Features:
+		Bust:   93cm
+		Band:   62cm
+		Waist:  55cm
+		Hip:	92cm
 
-        REALLY BIG breast
-            Bust - Band = 31
-            base on "Continental Europe cup size"
-            size = J cup
-            //THAT REALLY BIG !!
-        Beautiful
+		REALLY BIG breast
+			Bust - Band = 31
+			base on "Continental Europe cup size"
+			size = J cup
+			//THAT REALLY BIG !!
+		Beautiful
 
-    Personality:
-        cunning
-        Slutty / Lustful
-        Sinister / Evil
+	Personality:
+		cunning
+		Slutty / Lustful
+		Sinister / Evil
 
-    Trait:
-        Honey trap master
-        Forbidden / Evil Magic proficiency
-        Fire Magic proficiency
-        Wind Magic proficiency
+	Trait:
+		Honey trap master
+		Forbidden / Evil Magic proficiency
+		Fire Magic proficiency
+		Wind Magic proficiency
 
-    Note:
- 
+	Note:
 
 
 
+SIDE_CHARACTER_1:
+	Name:	Aqua Forterra
+	Alias:	Aqua
+	Gender:	Female
+	Age:	[empty fill later]
+	Height:	142cm
+	Race:	Dwarf
+
+	Features: // general appearance flat chest, small, frail, child like
+		Bust:   [empty fill later]
+		Band:   [empty fill later]
+		Waist:  [empty fill later]
+		Hip:	[empty fill later]
+
+	Personality:
+		[empty fill later]
+
+	Trait:
+		[empty fill later]
+
+	Note:
+		[empty fill later]
